@@ -1,6 +1,6 @@
 cask "blitztext" do
-  version "2.1.0"
-  sha256 "00db1f1378caab4d2e3b0d4e0f015f1b9a11ec497e48a73387a1314d1d5d72d0"
+  version "2.2.0"
+  sha256 "262d832103289305d36255f95d9daecc1361fc19b2c90b859c921ff8a423d56e"
 
   url "https://github.com/immodigit/blitztext-app/releases/download/v#{version}/Blitztext-#{version}.dmg"
   name "Blitztext"
